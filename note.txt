@@ -1,0 +1,4 @@
+issues spoted wit easy worship
+
+1. if spelling is wrong, it cannot find the scripture
+2. text must be exactly same in the scripture hence we cannot find the scripture
